@@ -1,6 +1,6 @@
 # Recycling Scale House Software Quick Start Guide (Mock up)
 ## Summary
-Team members covering breaks or absences at the scale house use this guide to work with tickets in Scale House Software.
+Team members covering breaks or absences at the scale house use this guide to work with tickets in the Scale House Software.
 ## Open a Ticket
 When a truck pulls on to the inbound scale to pick up a load, you will need to open a ticket.
 1. In the icon ribbon, click on tickets. This will open a new Scale House Software window.
