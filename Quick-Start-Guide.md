@@ -45,7 +45,7 @@ When a truck pulls on to the inbound scale to pick up a load, you will need to o
 ### Search by Ticket Number
 1. In the ticket id field, enter the ticket number.
 2. Press tab. This will start the search and highlight the ticket with the entered number.
-    * To run the search with a partial number, add an asterisk (*) to the end of the partial number.
+    * Add an asterisk (*) to the end of the number to run a the search with a partial number.
 3. Double click on the ticket number to select and open the ticket.
 ### Search by Company Code
 1. In the company code field, enter the company code.
