@@ -50,11 +50,11 @@ When a truck pulls on to the inbound scale to pick up a load, you will need to o
 ### Search by Company Code
 1. In the company code field, enter the **company code**.
 2. Press **tab**. This returns all the tickets that have the entered company code.
-    * Filter the results by using the Start Date and End Date fields to return all the tickets completed within those dates.
+    * Filter the results by using the Start Date and End Date fields to return all the tickets closed within those dates.
 3. Double click the **ticket number** to select and open the ticket.
 ### Search by Date
 1. In the Start date field, enter the **date**.
-2. Press **tab**. This returns all the tickets that were completed on that date.
+2. Press **tab**. This returns all the tickets that were closed on that date.
     * **Note:** The tickets are stored in the system by the completion date.
 3. Double click on ticket number to select and open the ticket.
 ## Print a Ticket
@@ -62,4 +62,17 @@ When a truck pulls on to the inbound scale to pick up a load, you will need to o
 2. Double click the **ticket number** to select and open the ticket.
 3. Review the ticket information to confirm that the correct ticket was opened.
 4. Click **Print Invoice**. This will print the ticket.
-    * **Note:** These steps only work for completed tickets. A ticket cannot be printed before it is completed.
+    * **Note:** These steps only work for closed tickets. A ticket cannot be printed before it is closed.
+## Void a Ticket
+There is not a delete function for tickets in Recycling Scale House Software. Instead, the ticket will need to be voided.
+### Voiding a Closed Ticket
+1. Search for the **ticket**. Refer to the Search for a Ticket section.
+2. In the bottom bar, click **Void Ticket**. The Void Ticket window opens.
+3. In the Reason field, enter a **brief description** of why the ticket is being voided.
+4. Click **void**. A voided invoice prints.
+### Voiding an Open Ticket
+1. Complete the ticket. Refer to the Close a Ticket section.
+    * If you do not have the outbound weight for the load, in the outbound weight field, enter the **inbound weight + 20 pounds.**
+2.	Search for the **ticket**. Refer to the Search for a Ticket section.
+3.	In the Reason field, enter a **brief description** of why the ticket is being voided.
+4.	Click **void**. A voided invoice prints.
