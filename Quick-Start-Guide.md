@@ -40,17 +40,20 @@ When a truck pulls on to the inbound scale to pick up a load, you will need to o
 4. In the bottom bar, click Finish. This will complete the ticket and print out the invoice.
     * If the Finish button does not appear in the bottom bar, refer to the Open a ticket and Close a ticket steps to ensure that all the information has been correctly entered.
     * **Note:** Reach out to the scale supervisor if the Finish button still does not appear or there are any errors preventing the ticket from closing.
-Search for a Ticket
+## Search for a Ticket
 1. In the icon ribbon, click View. The View Ticket window will open.
 ### Search by Ticket Number
 1. In the ticket id field, enter the ticket number.
 2. Press tab. This will start the search and highlight the ticket with the entered number.
-    * **Note:** To run the search with a partial number, add an asterisk (*) to the end of the partial number.
+    * To run the search with a partial number, add an asterisk (*) to the end of the partial number.
 3. Double click on the ticket number to select and open the ticket.
 ### Search by Company Code
 1. In the company code field, enter the company code.
 2. Press tab. This will return all the tickets that have the entered company code.
-    * **Note:** You can filter the results by using the start date and end date fields to return all the tickets completed within those dates.
+    * Filter the results by using the start date and end date fields to return all the tickets completed within those dates.
+3. Double click on the ticket number to select and open the ticket.
 ### Search by Date
-1. In the Start date field, enter the date. This will return all the tickets that were completed on that date.
+1. In the Start date field, enter the date.
+2. Press tab. This will return all the tickets that were completed on that date.
     * **Note:** The tickets are stored in the system by the completion date.
+3. Double click on the ticket number to select and open the ticket.
