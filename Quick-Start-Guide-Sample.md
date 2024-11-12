@@ -24,7 +24,7 @@ When a truck pulls on to the inbound scale to pick up a load, you will need to o
 10. In the Scale Data section, click **1** to collect the weight information from the inbound scale.
     * **Note:** If the scale weight is incorrect or there is an error that prevents the collection of the weight information, reach out to the scale supervisor.
 ## Hold a Ticket
-1. Confirm that all the necessary fields have been completed. The hold button does not appear until these are completed. Refer to the Open a ticket section.
+1. Confirm that all the necessary fields have been completed. The hold button does not display until these are completed. Refer to the Open a ticket section.
 2. In the bottom bar, click **hold**. This adds the ticket to the hold queue and clear the ticket window.
 ## Get a Held Ticket
 1. In the bottom bar, click **Get Held**. The Select Held Ticket window opens, displaying the hold queue.
@@ -44,7 +44,7 @@ When a truck pulls on to the inbound scale to pick up a load, you will need to o
 1. In the icon ribbon, click **View**. The View Ticket window opens.
 ### Search by Ticket Number
 1. In the Ticket Id field, enter the **ticket number**.
-2. Press **tab**. This starts the search and highlight the ticket with the entered number.
+2. Press **tab**. This starts the search and highlights the ticket with the entered number.
     * Add an asterisk (*) to the end of the number to run a the search with a partial number.
 3. Double click the **ticket number** to select and open the ticket.
 ### Search by Company Code
