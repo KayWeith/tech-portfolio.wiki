@@ -10,7 +10,9 @@ You can view the code [here](https://github.com/KayWeith/tech-portfolio/tree/mai
 Request a card from the specified deck.
 
 ## URL
+```
 https://deckofcardsapi.com/api/deck/{deck_id}/draw/
+```
 
 ## Query Parameters
 | Parameter | Description | Type | Required | Notes |
