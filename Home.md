@@ -1,9 +1,5 @@
 Hello, thank you for your interest in my portfolio!
 
-## Portfolio Website
-
-You can view my portfolio website [here](https://kaywportfolio.netlify.app/).
-
 ## Current Projects
 
 **Quick Start Guide**
